@@ -4,7 +4,7 @@ A responsive, static HTML/CSS/JavaScript portfolio designed for GitHub Pages.
 
 ## Publish with GitHub Pages
 
-1. Create a **public** repository named `raturidpk-ai.github.io` under the GitHub account `raturidpk-ai`.
+1. Create a **public** repository named `raturidp.github.io` under the GitHub account `raturidp`.
 2. Upload the contents of this folder to the repository root (the `index.html`, `styles.css`, `script.js`, `.nojekyll`, and `assets/` folder).
 3. In the repository, open **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**.
